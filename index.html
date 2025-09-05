@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Registration Form</h2>
+        <form id="registrationForm">
+            <div class="form-group">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+                <span class="error" id="nameError"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+                <span class="error" id="emailError"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" required>
+                <span class="error" id="passwordError"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="date">Date of Birth:</label>
+                <input type="date" id="date" name="date" required>
+                <span class="error" id="dateError"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="cnic">CNIC No.:</label>
+                <input type="text" id="cnic" name="cnic" placeholder="Enter 13 digit CNIC no." required>
+                <span class="error" id="cnicError"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="qualification"  onSubmit="return checkForSelection();">Qualification:</label>
+                <select id="qual" name="qualification" required>
+                    <option value="">Your Qualification</option>
+                    <option value="Matric">Matric</option>
+                    <option value="Inter">Inter</option>
+                    <option value="O'Levels">O'Levels</option>
+                    <option value="A'Levels">A'Levels</option>
+                    <option value="Bachelors">Bachelors</option>
+                    <option value="Masters">Masters</option>
+                    <option value="Others">Others</option>
+                </select>
+                <span class="error" id="qualError"></span>
+            </div>
+
+            <div class="form-group">
+                <label>Gender:</label>
+                <input type="radio" id="male" name="gender" value="male" required>
+                <label for="male">Male</label>
+                <input type="radio" id="female" name="gender" value="female">
+                <label for="female">Female</label>
+                <span class="error" id="genderError"></span>
+            </div>
+
+            <div class="form-group">
+                <input type="checkbox" id="terms" name="terms" required>
+                <label for="terms">I agree to the terms and conditions</label>
+                <span class="error" id="termsError"></span>
+            </div>
+
+            <button type="submit">Register</button>
+        </form>
+    </div>
+<script src="index.js"></script>
+   </body>
+</html>
